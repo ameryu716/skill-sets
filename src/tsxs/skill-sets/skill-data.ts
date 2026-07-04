@@ -42,8 +42,8 @@ const skill_sets_structures: skill_set_category_item[] = [
         lists: [
             {
                 icon_path: si_laravel,
-                name: "PHP(Laravel 8-12)",
-                career: 2.5,
+                name: "PHP(Laravel 5-12)",
+                career: 3,
                 sentence:
                     "Sanctumの使用を含むセキュアなREST-APIを、Laravelで構築・運用した経験があります。",
             },
@@ -62,7 +62,7 @@ const skill_sets_structures: skill_set_category_item[] = [
             {
                 icon_path: si_linux,
                 name: "Linux(WSL&Ubuntu)",
-                career: 2,
+                career: 3,
                 sentence:
                     "WSLやUbuntuを開発業務や社内サーバーの運用を通して使用した経験があります。",
             },
@@ -81,7 +81,7 @@ const skill_sets_structures: skill_set_category_item[] = [
             {
                 icon_path: si_mysql,
                 name: "MySQL",
-                career: 3,
+                career: 4,
                 sentence:
                     "基本的なSQL操作、インデックス設定を含んだDB設計の経験があります。",
             },
